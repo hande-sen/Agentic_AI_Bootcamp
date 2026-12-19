@@ -1,0 +1,30 @@
+Agentic AI Bootcamp
+Kapanış Projesi
+Katılımcılardan, eğitim kapsamında öğrendikleri yaklaşımları kullanarak Agentic AI ile gerçek
+veya gerçeğe yakın bir problemi çözen uygulama geliştirmeleri beklenmektedir.
+Proje konusu serbesttir. Örneğin; kurum içi dokümanlardan bilgi toplayıp kullanıcıya yanıt veren
+bir asistan, kullanıcı talebini analiz ederek gerekli işlemleri gerçekleştiren bir operasyon asistanı
+veya verileri analiz ederek rapor oluşturan bir agent sistemi geliştirilebilir.
+Teslim Formatı
+Proje bir GitHub repository üzerinden teslim edilmelidir. Repository içerisinde mutlaka:
+• Projenin kaynak kodları,
+• Projenin amacını ve çözülen problemi açıklayan bir README.md,
+• Kurulum ve çalıştırma adımları,
+• Kullanılan temel teknolojiler,
+• Uygulamanın çalıştığını gösteren ekran görüntüleri / proje görselleri bulunmalıdır.
+Değerlendirme Kriterleri
+1. Problem tanımı ve gerçek dünyaya uygunluk (%20)
+Çözülen problem net mi, gerçek veya gerçeğe yakın bir ihtiyaca karşılık geliyor mu? Agentic AI
+yaklaşımı bu problem için gerçekten gerekli mi, yoksa basit bir LLM çağrısı da yeterli olur
+muydu?
+2. Agentic mimari ve eğitimde öğrenilen yaklaşımların kullanımı (%20)
+Agent'ın planlama, araç kullanımı (tool calling), hafıza, çok adımlı akıl yürütme ve gerekiyorsa
+çoklu agent koordinasyonu gibi yetenekleri ne ölçüde ve ne kadar doğru kullanılmış? RAG,
+fonksiyon çağrıları, orkestrasyon gibi bileşenler yerinde tercih edilmiş mi?
+3. İşlevsellik ve çıktı kalitesi (%20)
+Uygulama uçtan uca çalışıyor mu? Agent'ın ürettiği yanıtlar, aldığı aksiyonlar veya oluşturduğu
+raporlar doğru ve tutarlı mı? Hatalı girdi, belirsiz talep veya araç hatası gibi durumlar ele alınmış
+mı?
+4. Kod kalitesi ve teknik uygulama (%20)
+Kod okunabilir, modüler ve düzenli mi? API anahtarları gibi hassas bilgiler güvenli yönetiliyor
+mu (ör. .env kullanımı)? Teknoloji seçimleri gerekçeli mi?

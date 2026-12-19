@@ -1,0 +1,7 @@
+# Opsiyonel: anlamsal embedding ile daha kaliteli RAG retrieval.
+# Kurulmazsa uygulama saf Python TF-IDF yedegi ile calismaya devam eder.
+#
+#   pip install -r requirements-rag.txt
+#
+-r requirements.txt
+sentence-transformers>=3.0

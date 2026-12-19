@@ -1,0 +1,17 @@
+# Agent & orchestration (create_agent API'si LangChain 1.x ile gelir)
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=0.3
+langchain-openai>=0.3
+langgraph>=1.0
+
+# Web arayuzu
+streamlit>=1.36
+
+# Dokuman RAG katmani (temel; PDF okuma + rag.py CLI)
+pypdf>=4.0
+ollama>=0.3
+
+# Opsiyonel anlamsal embedding (daha iyi retrieval).
+# Kurulu degilse RAG otomatik olarak saf Python TF-IDF yedegine gecer.
+# Kurmak icin: pip install -r requirements-rag.txt
